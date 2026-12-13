@@ -1,5 +1,7 @@
 # SchemaDrift: Polyglot AST Wire-Contract Validator
 
+[![CI](https://github.com/subratsahu3/schema-drift/actions/workflows/ci.yml/badge.svg)](https://github.com/subratsahu3/schema-drift/actions/workflows/ci.yml)
+
 **Live Interactive Web App:** [https://subratsahu3.github.io/schema-drift/](https://subratsahu3.github.io/schema-drift/)
 
 
